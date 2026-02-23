@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - Skill Exchange</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex">
+
+<!-- ================= SIDEBAR ================= -->
+<aside class="bg-blue-700 text-white w-64 p-6 hidden md:block fixed top-0 left-0 h-full w-64 bg-blue-700 text-white p-6">
+
+  <h2 class="text-2xl font-bold mb-8">Skill Exchange</h2>
+
+  <nav class="space-y-4">
+    <a href="dashboard.html" class="block bg-blue-600 p-2 rounded">📊 Dashboard</a>
+    <a href="profile.html" class="block hover:bg-blue-600 p-2 rounded">👤 My Profile</a>
+    <a href="admin.html" class="block hover:bg-blue-600 p-2 rounded">🛠 Admin Panel</a>
+    <a href="login.html" class="block hover:bg-red-500 p-2 rounded">🚪 Logout</a>
+  </nav>
+
+</aside>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div class="flex-1 flex flex-col flex-1 ml-0 md:ml-64 p-6">
+
+  <!-- Mobile Top Bar -->
+  <header class="bg-white shadow p-4 flex justify-between items-center md:hidden">
+    <h1 class="font-bold text-lg">Dashboard</h1>
+    <a href="login.html" class="text-red-500 font-semibold">Logout</a>
+  </header>
+
+  <main class="p-6">
+
+    <!-- ================= WELCOME SECTION ================= -->
+    <div class="mb-8">
+      <h1 class="text-3xl font-bold">Welcome, Student 👋</h1>
+      <p class="text-gray-600">Explore and connect with other skilled students.</p>
+    </div>
+
+    <!-- ================= STATISTICS ================= -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="text-gray-500">Total Students</h3>
+        <p class="text-3xl font-bold text-blue-600">25</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="text-gray-500">Available Skills</h3>
+        <p class="text-3xl font-bold text-green-600">12</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h3 class="text-gray-500">My Connections</h3>
+        <p class="text-3xl font-bold text-purple-600">5</p>
+      </div>
+
+    </div>
+
+    <!-- ================= SEARCH & FILTER (UI ONLY) ================= -->
+    <div class="bg-white p-6 rounded-xl shadow mb-10">
+      <div class="flex flex-col md:flex-row gap-4">
+
+        <input type="text"
+          placeholder="Search by name or skill..."
+          class="flex-1 p-3 border rounded">
+
+        <select class="p-3 border rounded">
+          <option>Filter by Skill</option>
+          <option>HTML</option>
+          <option>CSS</option>
+          <option>JavaScript</option>
+          <option>Design</option>
+          <option>Database</option>
+        </select>
+
+      </div>
+    </div>
+
+    <!-- ================= STUDENT CARDS ================= -->
+    <h2 class="text-2xl font-bold mb-6">Available Students</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- STUDENT CARD 1 -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <!-- 🔁 Replace image below -->
+        <img src="image2.jpg"
+             class="w-20 h-20 rounded-full mb-4">
+
+        <h3 class="text-lg font-bold">Kim claire</h3>
+        <p class="text-gray-600 mb-3">HTML, CSS, JavaScript</p>
+
+        <button class="bg-blue-600 text-white px-4 py-2 rounded">
+          Connect
+        </button>
+      </div>
+
+      <!-- STUDENT CARD 2 -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <!-- 🔁 Replace image below -->
+        <img src="image3.jpg"
+             class="w-20 h-20 rounded-full mb-4">
+
+        <h3 class="text-lg font-bold">Peter Smith</h3>
+        <p class="text-gray-600 mb-3">Graphic Design, UI/UX</p>
+
+        <button class="bg-blue-600 text-white px-4 py-2 rounded">
+          Connect
+        </button>
+      </div>
+
+      <!-- STUDENT CARD 3 -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <!-- 🔁 Replace image below -->
+        <img src="image4.jpg"
+             class="w-20 h-20 rounded-full mb-4">
+
+        <h3 class="text-lg font-bold">Michael Lee</h3>
+        <p class="text-gray-600 mb-3">Python, Database, Networking</p>
+
+        <button class="bg-blue-600 text-white px-4 py-2 rounded">
+          Connect
+        </button>
+      </div>
+
+      <!-- STUDENT CARD 4 -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <!-- 🔁 Replace image below -->
+        <img src="image5.jpg"
+             class="w-20 h-20 rounded-full mb-4">
+
+        <h3 class="text-lg font-bold">Grace Kim</h3>
+        <p class="text-gray-600 mb-3">Mobile App Development</p>
+
+        <button class="bg-blue-600 text-white px-4 py-2 rounded">
+          Connect
+        </button>
+      </div>
+
+      <!-- STUDENT CARD 5 -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <!-- 🔁 Replace image below -->
+        <img src="image6.jpg"
+             class="w-20 h-20 rounded-full mb-4">
+
+        <h3 class="text-lg font-bold">Ange brom</h3>
+        <p class="text-gray-600 mb-3">Cybersecurity, Linux</p>
+
+        <button class="bg-blue-600 text-white px-4 py-2 rounded">
+          Connect
+        </button>
+      </div>
+
+      <!-- STUDENT CARD 6 -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+        <!-- 🔁 Replace image below -->
+        <img src="image7.jpg"
+             class="w-20 h-20 rounded-full mb-4">
+
+        <h3 class="text-lg font-bold">Sarah Wilson</h3>
+        <p class="text-gray-600 mb-3">Video Editing, Content Creation</p>
+
+        <button class="bg-blue-600 text-white px-4 py-2 rounded">
+          Connect
+        </button>
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+</body>
+</html>

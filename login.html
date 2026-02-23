@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Skill Exchange</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 flex flex-col min-h-screen">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-blue-600 text-white p-4 flex justify-between items-center">
+  <h1 class="text-xl font-bold">Skill Exchange</h1>
+  <div>
+    <a href="index.html" class="mr-4 hover:underline">Home</a>
+    <a href="register.html" class="hover:underline">Register</a>
+  </div>
+</nav>
+
+<!-- ================= LOGIN SECTION ================= -->
+<main class="flex-grow flex items-center justify-center px-4">
+
+  <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-md">
+    <h2 class="text-2xl font-bold mb-6 text-center text-gray-800">
+      Welcome Back
+    </h2>
+
+    <form id="loginForm" class="space-y-4">
+
+      <input type="email" id="loginEmail" placeholder="Email"
+        class="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+      <input type="password" id="loginPassword" placeholder="Password"
+        class="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+      <a href="dashboard.html"
+        class="w-full bg-blue-600 hover:bg-blue-700 transition text-white p-3 rounded font-semibold">
+        Login
+      </a>
+    </form>
+
+    <p class="text-sm mt-6 text-center text-gray-600">
+      Don’t have an account?
+      <a href="register.html" class="text-blue-600 font-medium hover:underline">
+        Register
+      </a>
+    </p>
+  </div>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-gray-800 text-white text-center p-4 mt-10">
+  © 2026 Skill Exchange Platform | All Rights Reserved
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
