@@ -1,4 +1,3 @@
-# Skill Exchange Platform
 
 ## Project Description
 
