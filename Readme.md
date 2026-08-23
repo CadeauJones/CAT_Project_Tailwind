@@ -1,6 +1,6 @@
-# 🎓 Skill Exchange Platform
+# Skill Exchange Platform
 
-## 📌 Project Description
+## Project Description
 
 The **Skill Exchange Platform** is a frontend web application designed to help students connect and share skills such as programming, design, and other technical abilities.
 
@@ -10,31 +10,31 @@ The project is built using:
 * Tailwind CSS
 * Static frontend design
 
-⚠️ Note: This project does not include backend functionality.
+ Note: This project does not include backend functionality.
 
 ---
 
-## 👥 Users of the System
+## Users of the System
 
-### 👑 Admin
+### Admin
 
 * View users list
 * Manage users (visual interface)
 
-### 👤 Student User
+### Student User
 
 * Create profile (visual form)
 * Edit profile information
 * View other students
 * Connect with others (UI only)
 
-### 👀 Visitor
+### Visitor
 
 * Can browse homepage content
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 
 * HTML5
 * Tailwind CSS Framework
@@ -42,7 +42,7 @@ The project is built using:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 /skill-exchange
@@ -58,18 +58,18 @@ The project is built using:
 
 ---
 
-## 🎨 UI Features
+## UI Features
 
-✅ Responsive sidebar navigation
-✅ Profile page layout
-✅ Dashboard statistics cards
-✅ User cards display
-✅ Form design interfaces
-✅ Static search and filter UI
+ Responsive sidebar navigation
+ Profile page layout
+ Dashboard statistics cards
+ User cards display
+ Form design interfaces
+ Static search and filter UI
 
 ---
 
-## ⚠️ System Limitation
+## System Limitation
 
 * No database connection
 * No backend server
@@ -80,7 +80,7 @@ Frontend only demonstration project.
 
 ---
 
-## 💡 Future Improvements
+## Future Improvements
 
 * Add backend authentication
 * Connect database storage
@@ -90,12 +90,13 @@ Frontend only demonstration project.
 
 ---
 
-## 👨‍💻 Author
+## Author
+Cadeau Johnson Habumugisha
 
 Skill Exchange Platform Project
 
 ---
 
-## 📅 Year
+## Year
 
 2026
